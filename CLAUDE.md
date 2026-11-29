@@ -58,7 +58,7 @@ Dockerfile, docker-compose.yml, docker/entrypoint.sh
 docker compose up --build
 ROBOTS=20 SIM_SPEED=5 docker compose up      # fleet size / sim speed
 
-# Unit + headless-swarm tests — NO ROS needed, runs in ~2 s on any machine
+# Unit + headless-swarm tests — NO ROS needed, runs in ~1 min
 python3 -m venv .venv && .venv/bin/pip install pytest
 PYTHONPATH=src/battery_swarm .venv/bin/python -m pytest src/battery_swarm/test -q
 
@@ -94,7 +94,7 @@ image is `ros:humble-ros-base` (multi-arch; developed on ARM64 Apple Silicon). W
   (`RobotModel._goto`) and drop waypoints they are past. Tasks by zone (`Warehouse.random_task`);
   hand-placed points `snap` out of racks. Dashboard gets the plan + per-robot routes from
   `dashboard_node` (`/api/state` keys `layout`, `stations`, robot `path`/`next_path`, task `path`/`home`).
-  (An earlier open-floor version with 3 round pads was removed; last in commit `4cfa0c3`.)
+  (An earlier open-floor version with 3 round pads was removed; last in commit `1a91cb7`.)
 
 - **Robots are type-agnostic** (any robot can do any task, like identical warehouse drive units);
   **tasks have kinds** (`core/tasks.py`): Pick 3 s / 1.5–3 %, Transport pickup→drop-off

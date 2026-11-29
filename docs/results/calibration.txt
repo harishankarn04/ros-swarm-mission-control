@@ -1,4 +1,4 @@
-Measured on the warehouse floor at commit ed54eff (2026-11-29).
+Measured on the warehouse floor at commit 6e659ec (2026-11-29).
 warehouse floor, 18 robots, 400 s, saturated load, seeds=3
 profile     epsilon  accepted  bad end %  refused %  lost
 default       0.200      1105      1.09%     39.88%   0.3

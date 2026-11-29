@@ -50,4 +50,4 @@ These are not papers, but a few parameters come from them:
 
 The earlier, much longer research notes (about 300 links gathered while designing the project)
 were folded into this file and `STUDY_GUIDE.md`. They remain in the git history at commit
-`ed5bc35` if a source ever needs to be traced: `git show ed5bc35 --stat`.
+`810f69b` if a source ever needs to be traced: `git show 810f69b --stat`.
